@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-11-30.json  |  交易对快照: pairs-2026-12-01.json
+// App 快照: 2026-11-30.json  |  交易对快照: pairs-2026-12-02.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-01T16:48:40.692Z",
+  "collectedAt": "2026-12-02T22:12:32.467Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -830,6 +830,9 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "MMT/TRY",
         "MMT/USDC",
         "MMT/USDT",
+        "MON/TRY",
+        "MON/USDC",
+        "MON/USDT",
         "MORPHO/TRY",
         "MORPHO/USDC",
         "MORPHO/USDT",
@@ -1462,7 +1465,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1385,
+      "count": 1388,
       "error": null
     },
     "okx": {
@@ -2448,6 +2451,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XBIDU/USDT",
         "XBMNR/USDT",
         "XBOT/USDT",
+        "XBRKB/USDC",
         "XBRKB/USDT",
         "XBSP/USDC",
         "XBSP/USDT",
@@ -2545,6 +2549,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XMRNA/USDT",
         "XMRVL/USDC",
         "XMRVL/USDT",
+        "XMSFT/USDC",
         "XMSFT/USDT",
         "XMSTR/USDC",
         "XMSTR/USDT",
@@ -2718,7 +2723,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1250,
+      "count": 1252,
       "error": null
     },
     "bybit": {
@@ -3366,6 +3371,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rAUPH/USDT",
         "rAUR/USDT",
         "rAURA/USDT",
+        "rAURE/USDT",
         "rAVA/USDT",
         "rAVAH/USDT",
         "rAVAL/USDT",
@@ -5767,7 +5773,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rTDY/USDT",
         "rTE/USDT",
         "rTEAM/USDT",
-        "rTECH/USDT",
         "rTECK/USDT",
         "rTECL/USDT",
         "rTEL/USDT",
@@ -6384,20 +6389,20 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-11-30.json",
+    "previousSnapshot": "pairs-2026-12-01.json",
     "newPairs": {
       "binance": [
-        "MINIMAXB/USDT",
-        "TENCENTB/USDT",
-        "TTWOB/USDT",
-        "ZHIPUB/USDT"
+        "MON/TRY",
+        "MON/USDC",
+        "MON/USDT"
       ],
-      "okx": [],
+      "okx": [
+        "XBRKB/USDC",
+        "XMSFT/USDC"
+      ],
       "bybit": [],
       "bitget": [
-        "rANTD/USDT",
-        "rANTO/USDT",
-        "rARTY/USDT"
+        "rAURE/USDT"
       ]
     }
   }
