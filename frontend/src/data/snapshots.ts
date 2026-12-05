@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-11-30.json  |  交易对快照: pairs-2026-12-04.json
+// App 快照: 2026-11-30.json  |  交易对快照: pairs-2026-12-05.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-04T01:34:40.982Z",
+  "collectedAt": "2026-12-05T08:36:22.058Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -2476,6 +2476,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XCRWD/USDT",
         "XCRWV/USDC",
         "XCRWV/USDT",
+        "XCSCO/USDC",
         "XCSCO/USDT",
         "XCVNA/USDT",
         "XCYPH/USDT",
@@ -2526,6 +2527,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XJNJ/USDT",
         "XJPM/USDT",
         "XKLAC/USDT",
+        "XKO/USDC",
         "XKO/USDT",
         "XKORU/USDT",
         "XKSTR/USDT",
@@ -2588,6 +2590,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XPL/TRY",
         "XPL/USDC",
         "XPL/USDT",
+        "XPLTR/USDC",
         "XPLTR/USDT",
         "XPOET/USDT",
         "XPOPMART/USDT",
@@ -2726,7 +2729,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1255,
+      "count": 1258,
       "error": null
     },
     "bybit": {
@@ -5563,7 +5566,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSIND/USDT",
         "rSIRI/USDT",
         "rSITE/USDT",
-        "rSITM/USDT",
         "rSJM/USDT",
         "rSKDD/USDT",
         "rSKE/USDT",
@@ -6386,18 +6388,18 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3649,
+      "count": 3648,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-02.json",
+    "previousSnapshot": "pairs-2026-12-04.json",
     "newPairs": {
       "binance": [],
       "okx": [
-        "XJNJ/USDC",
-        "XLLY/USDC",
-        "XTSM/USDC"
+        "XCSCO/USDC",
+        "XKO/USDC",
+        "XPLTR/USDC"
       ],
       "bybit": [],
       "bitget": []
