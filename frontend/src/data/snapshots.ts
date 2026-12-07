@@ -1,10 +1,10 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-11-30.json  |  交易对快照: pairs-2026-12-06.json
+// App 快照: 2026-12-07.json  |  交易对快照: pairs-2026-12-07.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
-  "collectedAt": "2026-11-30T09:13:36.508Z",
+  "collectedAt": "2026-12-07T09:11:17.971Z",
   "storeCountry": "hk",
   "apps": [
     {
@@ -14,12 +14,12 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.czzhao.binance",
       "trackName": "幣安 - 買比特幣，就用全球第一投資理財首選加密貨幣交易所",
       "sellerName": "Binance Switzerland AG",
-      "version": "3.23.3",
-      "releaseDate": "2026-11-30T01:42:18Z",
+      "version": "3.23.4",
+      "releaseDate": "2026-12-04T02:31:28Z",
       "releaseNotes": "我們已修復了漏洞並提升效能。敬請期待後續更新。",
       "trackViewUrl": "https://apps.apple.com/hk/app/%E5%B9%A3%E5%AE%89-%E8%B2%B7%E6%AF%94%E7%89%B9%E5%B9%A3-%E5%B0%B1%E7%94%A8%E5%85%A8%E7%90%83%E7%AC%AC%E4%B8%80%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1%E9%A6%96%E9%81%B8%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80/id1436799971?uo=4",
       "versionChanged": true,
-      "previousVersion": "3.23.1",
+      "previousVersion": "3.23.3",
       "error": null
     },
     {
@@ -29,12 +29,12 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.okex.OKExAppstoreFull",
       "trackName": "OKX — 全球千萬用戶的加密資產交易首選",
       "sellerName": "OKX Inc.",
-      "version": "6.199.0",
-      "releaseDate": "2026-11-23T08:46:31Z",
+      "version": "6.200.1",
+      "releaseDate": "2026-12-04T01:23:40Z",
       "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
       "trackViewUrl": "https://apps.apple.com/hk/app/okx-%E5%85%A8%E7%90%83%E5%8D%83%E8%90%AC%E7%94%A8%E6%88%B6%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B3%87%E7%94%A2%E4%BA%A4%E6%98%93%E9%A6%96%E9%81%B8/id1327268470?uo=4",
       "versionChanged": true,
-      "previousVersion": "6.198.0",
+      "previousVersion": "6.199.0",
       "error": null
     },
     {
@@ -44,12 +44,12 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.bybit.app",
       "trackName": "Bybit - 虛擬貨幣交易所｜比特幣、美股與 crypto",
       "sellerName": "Bybit Fintech Limited",
-      "version": "5.30.0",
-      "releaseDate": "2026-11-26T12:43:53Z",
+      "version": "5.30.2",
+      "releaseDate": "2026-12-01T06:25:51Z",
       "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
       "trackViewUrl": "https://apps.apple.com/hk/app/bybit-%E8%99%9B%E6%93%AC%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80-%E6%AF%94%E7%89%B9%E5%B9%A3-%E7%BE%8E%E8%82%A1%E8%88%87-crypto/id1488296980?uo=4",
       "versionChanged": true,
-      "previousVersion": "5.29.0",
+      "previousVersion": "5.30.0",
       "error": null
     },
     {
@@ -59,19 +59,19 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.bitget.exchange.global",
       "trackName": "Bitget-比特幣、以太幣加密貨幣交易所",
       "sellerName": "BG LIMITED",
-      "version": "3.3.0",
-      "releaseDate": "2026-11-25T01:55:05Z",
-      "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- UTA 帳戶預估強平價互動體驗優化，下單時可自動顯示\n- GetAgent 功能優化，合約持倉自動取得倉位分析\n- UTA 合約跟單新增追蹤出場與自訂跟單倍數，風控更靈活\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
+      "version": "3.4.0",
+      "releaseDate": "2026-12-03T03:06:40Z",
+      "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- UTA 保證金折算可用優化，使用更便捷\n- 資產頁優化，圖示全新升級，欄位更清晰\n- 理財產品升級，體驗更流暢\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
       "trackViewUrl": "https://apps.apple.com/hk/app/bitget-%E6%AF%94%E7%89%B9%E5%B9%A3-%E4%BB%A5%E5%A4%AA%E5%B9%A3%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80/id1442778704?uo=4",
       "versionChanged": true,
-      "previousVersion": "3.2.0",
+      "previousVersion": "3.3.0",
       "error": null
     }
   ]
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-06T08:21:43.608Z",
+  "collectedAt": "2026-12-07T09:11:17.363Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -6393,7 +6393,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-05.json",
+    "previousSnapshot": "pairs-2026-12-06.json",
     "newPairs": {
       "binance": [],
       "okx": [],
@@ -6405,6 +6405,14 @@ export const pairsSnapshot: PairsSnapshot | null = {
 
 export const appHistory: AppHistory = {
   "binance": [
+    {
+      "key": "binance",
+      "name": "Binance（币安）",
+      "version": "3.23.4",
+      "releaseDate": "2026-12-04T02:31:28Z",
+      "releaseNotes": "我們已修復了漏洞並提升效能。敬請期待後續更新。",
+      "recordedAt": "2026-12-07T09:11:17.971Z"
+    },
     {
       "key": "binance",
       "name": "Binance（币安）",
@@ -6476,17 +6484,17 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-09-11T06:21:35Z",
       "releaseNotes": "修復了部分用戶反饋的問題，並優化產品體驗，請更新至最新版本以獲取更流暢的使用體驗。",
       "recordedAt": "2026-09-14T05:32:59.999Z"
-    },
-    {
-      "key": "binance",
-      "name": "Binance（币安）",
-      "version": "3.20.2",
-      "releaseDate": "2026-09-04T13:06:30Z",
-      "releaseNotes": "修復了部分用戶反饋的問題，並優化產品體驗，請更新至最新版本以獲取更流暢的使用體驗。",
-      "recordedAt": "2026-09-07T05:24:59.692Z"
     }
   ],
   "okx": [
+    {
+      "key": "okx",
+      "name": "OKX",
+      "version": "6.200.1",
+      "releaseDate": "2026-12-04T01:23:40Z",
+      "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
+      "recordedAt": "2026-12-07T09:11:17.971Z"
+    },
     {
       "key": "okx",
       "name": "OKX",
@@ -6558,17 +6566,17 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-10-02T01:44:39Z",
       "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
       "recordedAt": "2026-10-05T06:23:52.484Z"
-    },
-    {
-      "key": "okx",
-      "name": "OKX",
-      "version": "6.190.0",
-      "releaseDate": "2026-09-25T08:59:19Z",
-      "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
-      "recordedAt": "2026-09-28T06:04:49.138Z"
     }
   ],
   "bybit": [
+    {
+      "key": "bybit",
+      "name": "Bybit",
+      "version": "5.30.2",
+      "releaseDate": "2026-12-01T06:25:51Z",
+      "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
+      "recordedAt": "2026-12-07T09:11:17.971Z"
+    },
     {
       "key": "bybit",
       "name": "Bybit",
@@ -6640,17 +6648,17 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-09-16T02:48:12Z",
       "releaseNotes": "此版本更新包括：\n\n1. 用戶界面煥新升級，整體操作體驗更加絲滑流暢。\n2. 修復功能問題，提升應用穩定性，進一步優化使用體驗。",
       "recordedAt": "2026-09-21T05:37:22.650Z"
-    },
-    {
-      "key": "bybit",
-      "name": "Bybit",
-      "version": "5.25.0",
-      "releaseDate": "2026-09-11T03:52:58Z",
-      "releaseNotes": "此版本更新包括：\n\n1. 用戶界面煥新升級，整體操作體驗更加絲滑流暢。\n2. 修復功能問題，提升應用穩定性，進一步優化使用體驗。",
-      "recordedAt": "2026-09-14T05:32:59.999Z"
     }
   ],
   "bitget": [
+    {
+      "key": "bitget",
+      "name": "Bitget",
+      "version": "3.4.0",
+      "releaseDate": "2026-12-03T03:06:40Z",
+      "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- UTA 保證金折算可用優化，使用更便捷\n- 資產頁優化，圖示全新升級，欄位更清晰\n- 理財產品升級，體驗更流暢\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
+      "recordedAt": "2026-12-07T09:11:17.971Z"
+    },
     {
       "key": "bitget",
       "name": "Bitget",
@@ -6722,14 +6730,6 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-08-29T00:59:06Z",
       "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- 交易機器人入口全新調整，互動體驗更加流暢\n- UTA 帳戶交易體驗升級，操作更加高效\n- 直播間功能體驗提升，觀看與互動更加精彩\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
       "recordedAt": "2026-08-31T06:22:29.618Z"
-    },
-    {
-      "key": "bitget",
-      "name": "Bitget",
-      "version": "2.91.1",
-      "releaseDate": "2026-08-13T01:19:03Z",
-      "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- 熱搜排行榜全新改版，行情分頁體驗更流暢\n- UTA 帳戶模式切換優化，操作更加便利\n- AI 機器人收益率顯示升級，數據一目了然\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
-      "recordedAt": "2026-08-17T02:12:39.780Z"
     }
   ]
 };
