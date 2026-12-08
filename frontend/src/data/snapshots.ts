@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-07.json  |  交易对快照: pairs-2026-12-07.json
+// App 快照: 2026-12-07.json  |  交易对快照: pairs-2026-12-08.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-07T09:11:17.363Z",
+  "collectedAt": "2026-12-08T11:27:24.314Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -1127,7 +1127,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "SNX/TRY",
         "SNX/USDC",
         "SNX/USDT",
-        "SNXXB/USDT",
         "SOL/BNB",
         "SOL/BRL",
         "SOL/BTC",
@@ -1465,7 +1464,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1388,
+      "count": 1387,
       "error": null
     },
     "okx": {
@@ -5566,6 +5565,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSIND/USDT",
         "rSIRI/USDT",
         "rSITE/USDT",
+        "rSITM/USDT",
         "rSJM/USDT",
         "rSKDD/USDT",
         "rSKE/USDT",
@@ -5621,7 +5621,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSNPHY/USDT",
         "rSNPS/USDT",
         "rSNX/USDT",
-        "rSNXX/USDT",
         "rSNY/USDT",
         "rSO/USDT",
         "rSOBKY/USDT",
@@ -6393,12 +6392,14 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-06.json",
+    "previousSnapshot": "pairs-2026-12-07.json",
     "newPairs": {
       "binance": [],
       "okx": [],
       "bybit": [],
-      "bitget": []
+      "bitget": [
+        "rSITM/USDT"
+      ]
     }
   }
 };
