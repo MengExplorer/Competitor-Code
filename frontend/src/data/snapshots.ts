@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-07.json  |  交易对快照: pairs-2026-12-10.json
+// App 快照: 2026-12-07.json  |  交易对快照: pairs-2026-12-11.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-10T14:55:09.627Z",
+  "collectedAt": "2026-12-11T15:55:49.924Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -992,6 +992,8 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "PORTO/TRY",
         "PORTO/USDT",
         "POWR/USDT",
+        "PREDICT/USDC",
+        "PREDICT/USDT",
         "PROM/USDT",
         "PROVE/TRY",
         "PROVE/USDC",
@@ -1468,7 +1470,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1391,
+      "count": 1393,
       "error": null
     },
     "okx": {
@@ -2042,8 +2044,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "MOVE/EUR",
         "MOVE/USDC",
         "MOVE/USDT",
-        "NAVX/EUR",
-        "NAVX/USDC",
         "NAVX/USDT",
         "NEAR/EUR",
         "NEAR/TRY",
@@ -2204,8 +2204,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "RSR/EUR",
         "RSR/USDC",
         "RSR/USDT",
-        "RVN/EUR",
-        "RVN/USDC",
         "RVN/USDT",
         "S/EUR",
         "S/USDC",
@@ -2731,7 +2729,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1257,
+      "count": 1253,
       "error": null
     },
     "bybit": {
@@ -2890,7 +2888,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "DEBIT/USDT",
         "DEEP/USDT",
         "DGAI/USDT",
-        "DMC/USDT",
         "DNA/USDT",
         "DODO/USDT",
         "DOGE/EUR",
@@ -3001,7 +2998,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "KLV/USDT",
         "KMNO/USDT",
         "KNC/USDT",
-        "KOR/USDT",
         "KSM/USDT",
         "KUB/USDT",
         "LA/USDT",
@@ -3058,7 +3054,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "NEAR/USDT",
         "NEIROCTO/USDT",
         "NEO/USDT",
-        "NERO/USDT",
         "NES/USDT",
         "NESS/USDT",
         "NEWT/USDT",
@@ -6391,24 +6386,20 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3649,
+      "count": 3646,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-09.json",
+    "previousSnapshot": "pairs-2026-12-10.json",
     "newPairs": {
-      "binance": [],
-      "okx": [
-        "STRN/EUR",
-        "STRN/TRY",
-        "STRN/USDC"
+      "binance": [
+        "PREDICT/USDC",
+        "PREDICT/USDT"
       ],
+      "okx": [],
       "bybit": [],
-      "bitget": [
-        "rBN/USDT",
-        "rCBRG/USDT"
-      ]
+      "bitget": []
     }
   }
 };
