@@ -1,10 +1,10 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-07.json  |  交易对快照: pairs-2026-12-13.json
+// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-14.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
-  "collectedAt": "2026-12-07T09:11:17.971Z",
+  "collectedAt": "2026-12-14T15:00:07.472Z",
   "storeCountry": "hk",
   "apps": [
     {
@@ -18,8 +18,8 @@ export const appSnapshot: AppSnapshot | null = {
       "releaseDate": "2026-12-04T02:31:28Z",
       "releaseNotes": "我們已修復了漏洞並提升效能。敬請期待後續更新。",
       "trackViewUrl": "https://apps.apple.com/hk/app/%E5%B9%A3%E5%AE%89-%E8%B2%B7%E6%AF%94%E7%89%B9%E5%B9%A3-%E5%B0%B1%E7%94%A8%E5%85%A8%E7%90%83%E7%AC%AC%E4%B8%80%E6%8A%95%E8%B3%87%E7%90%86%E8%B2%A1%E9%A6%96%E9%81%B8%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80/id1436799971?uo=4",
-      "versionChanged": true,
-      "previousVersion": "3.23.3",
+      "versionChanged": false,
+      "previousVersion": "3.23.4",
       "error": null
     },
     {
@@ -29,12 +29,12 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.okex.OKExAppstoreFull",
       "trackName": "OKX — 全球千萬用戶的加密資產交易首選",
       "sellerName": "OKX Inc.",
-      "version": "6.200.1",
-      "releaseDate": "2026-12-04T01:23:40Z",
+      "version": "6.202.0",
+      "releaseDate": "2026-12-14T07:38:18Z",
       "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
       "trackViewUrl": "https://apps.apple.com/hk/app/okx-%E5%85%A8%E7%90%83%E5%8D%83%E8%90%AC%E7%94%A8%E6%88%B6%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B3%87%E7%94%A2%E4%BA%A4%E6%98%93%E9%A6%96%E9%81%B8/id1327268470?uo=4",
       "versionChanged": true,
-      "previousVersion": "6.199.0",
+      "previousVersion": "6.200.1",
       "error": null
     },
     {
@@ -44,12 +44,12 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.bybit.app",
       "trackName": "Bybit - 虛擬貨幣交易所｜比特幣、美股與 crypto",
       "sellerName": "Bybit Fintech Limited",
-      "version": "5.30.2",
-      "releaseDate": "2026-12-01T06:25:51Z",
+      "version": "5.31.0",
+      "releaseDate": "2026-12-10T09:33:38Z",
       "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
       "trackViewUrl": "https://apps.apple.com/hk/app/bybit-%E8%99%9B%E6%93%AC%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80-%E6%AF%94%E7%89%B9%E5%B9%A3-%E7%BE%8E%E8%82%A1%E8%88%87-crypto/id1488296980?uo=4",
       "versionChanged": true,
-      "previousVersion": "5.30.0",
+      "previousVersion": "5.30.2",
       "error": null
     },
     {
@@ -63,15 +63,15 @@ export const appSnapshot: AppSnapshot | null = {
       "releaseDate": "2026-12-03T03:06:40Z",
       "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- UTA 保證金折算可用優化，使用更便捷\n- 資產頁優化，圖示全新升級，欄位更清晰\n- 理財產品升級，體驗更流暢\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
       "trackViewUrl": "https://apps.apple.com/hk/app/bitget-%E6%AF%94%E7%89%B9%E5%B9%A3-%E4%BB%A5%E5%A4%AA%E5%B9%A3%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80/id1442778704?uo=4",
-      "versionChanged": true,
-      "previousVersion": "3.3.0",
+      "versionChanged": false,
+      "previousVersion": "3.4.0",
       "error": null
     }
   ]
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-13T13:58:32.045Z",
+  "collectedAt": "2026-12-14T15:00:06.839Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -1084,6 +1084,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "SAND/USDT",
         "SANTOS/TRY",
         "SANTOS/USDT",
+        "SAPIEN/JPY",
         "SAPIEN/TRY",
         "SAPIEN/USDC",
         "SAPIEN/USDT",
@@ -1311,6 +1312,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "USDE/USDC",
         "USDE/USDT",
         "USDEB/USDT",
+        "USDS/JPY",
         "USDS/USDT",
         "USDT/AED",
         "USDT/ARS",
@@ -1470,7 +1472,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1393,
+      "count": 1395,
       "error": null
     },
     "okx": {
@@ -2044,7 +2046,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "MOVE/EUR",
         "MOVE/USDC",
         "MOVE/USDT",
-        "NAVX/USDT",
         "NEAR/EUR",
         "NEAR/TRY",
         "NEAR/USDC",
@@ -2204,7 +2205,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "RSR/EUR",
         "RSR/USDC",
         "RSR/USDT",
-        "RVN/USDT",
         "S/EUR",
         "S/USDC",
         "S/USDT",
@@ -2225,7 +2225,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "SCR/EUR",
         "SCR/USDC",
         "SCR/USDT",
-        "SD/USDT",
         "SEI/EUR",
         "SEI/TRY",
         "SEI/USDC",
@@ -2717,7 +2716,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZK/TRY",
         "ZK/USDC",
         "ZK/USDT",
-        "ZKJ/USDT",
         "ZORA/EUR",
         "ZORA/USDC",
         "ZORA/USDT",
@@ -2729,7 +2727,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1253,
+      "count": 1249,
       "error": null
     },
     "bybit": {
@@ -4354,6 +4352,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rHEI/USDT",
         "rHELE/USDT",
         "rHEPS/USDT",
+        "rHESAY/USDT",
         "rHESM/USDT",
         "rHFWA/USDT",
         "rHG/USDT",
@@ -5104,7 +5103,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rOFRM/USDT",
         "rOGC/USDT",
         "rOGE/USDT",
-        "rOGN/USDT",
         "rOGS/USDT",
         "rOHI/USDT",
         "rOI/USDT",
@@ -6390,12 +6388,17 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-12.json",
+    "previousSnapshot": "pairs-2026-12-13.json",
     "newPairs": {
-      "binance": [],
+      "binance": [
+        "SAPIEN/JPY",
+        "USDS/JPY"
+      ],
       "okx": [],
       "bybit": [],
-      "bitget": []
+      "bitget": [
+        "rHESAY/USDT"
+      ]
     }
   }
 };
@@ -6487,6 +6490,14 @@ export const appHistory: AppHistory = {
     {
       "key": "okx",
       "name": "OKX",
+      "version": "6.202.0",
+      "releaseDate": "2026-12-14T07:38:18Z",
+      "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
+      "recordedAt": "2026-12-14T15:00:07.472Z"
+    },
+    {
+      "key": "okx",
+      "name": "OKX",
       "version": "6.200.1",
       "releaseDate": "2026-12-04T01:23:40Z",
       "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
@@ -6555,17 +6566,17 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-10-05T06:25:05Z",
       "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
       "recordedAt": "2026-10-12T06:43:20.707Z"
-    },
-    {
-      "key": "okx",
-      "name": "OKX",
-      "version": "6.191.1",
-      "releaseDate": "2026-10-02T01:44:39Z",
-      "releaseNotes": "我們優化了性能並修復了部分問題。\n立即更新 OKX App，讓您緊隨數字貨幣市場變幻，探索不一樣的 Web3 世界！\n\n歡迎大家提供意見指教。如果您有任何建議，可聯係我們的客服。",
-      "recordedAt": "2026-10-05T06:23:52.484Z"
     }
   ],
   "bybit": [
+    {
+      "key": "bybit",
+      "name": "Bybit",
+      "version": "5.31.0",
+      "releaseDate": "2026-12-10T09:33:38Z",
+      "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
+      "recordedAt": "2026-12-14T15:00:07.472Z"
+    },
     {
       "key": "bybit",
       "name": "Bybit",
@@ -6637,14 +6648,6 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-09-25T06:56:44Z",
       "releaseNotes": "Bybit：加密貨幣、股票、合約及多資產新金融平台。\n\n新：Bybit AI，您的專屬 AI 助手，交易、查詢、一切盡在掌中。讓 AI 替您智慧交易，盡在 Bybit App。\n\n新：TradFi 永續期權。全天候交易 Tesla、NVIDIA、QQQ 等股票期權，支持碎股交易及全方位策略。\n\n此外，我們還進行了性能優化與問題修復。喜歡 Bybit 嗎？您的一句評價，是我們前進的動力。",
       "recordedAt": "2026-09-28T06:04:49.138Z"
-    },
-    {
-      "key": "bybit",
-      "name": "Bybit",
-      "version": "5.25.5",
-      "releaseDate": "2026-09-16T02:48:12Z",
-      "releaseNotes": "此版本更新包括：\n\n1. 用戶界面煥新升級，整體操作體驗更加絲滑流暢。\n2. 修復功能問題，提升應用穩定性，進一步優化使用體驗。",
-      "recordedAt": "2026-09-21T05:37:22.650Z"
     }
   ],
   "bitget": [
