@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-14.json
+// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-15.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-14T15:00:06.839Z",
+  "collectedAt": "2026-12-15T19:54:25.049Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -2935,6 +2935,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "GALA/USDT",
         "GAME2/USDT",
         "GAS/USDT",
+        "GEN/USDT",
         "GENIUS/USDT",
         "GLM/USDT",
         "GMT/USDT",
@@ -6383,21 +6384,18 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3645,
+      "count": 3646,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-13.json",
+    "previousSnapshot": "pairs-2026-12-14.json",
     "newPairs": {
-      "binance": [
-        "SAPIEN/JPY",
-        "USDS/JPY"
-      ],
+      "binance": [],
       "okx": [],
       "bybit": [],
       "bitget": [
-        "rHESAY/USDT"
+        "GEN/USDT"
       ]
     }
   }
