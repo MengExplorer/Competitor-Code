@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-15.json
+// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-16.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-15T19:54:25.049Z",
+  "collectedAt": "2026-12-16T11:58:22.531Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -353,6 +353,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "BTC/USDS",
         "BTC/USDT",
         "BTTC/USDT",
+        "BYDB/USDT",
         "C/TRY",
         "C/USDC",
         "C/USDT",
@@ -585,6 +586,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "GENIUS/USDC",
         "GENIUS/USDT",
         "GEVB/USDT",
+        "GIGADEVB/USDT",
         "GIGGLE/JPY",
         "GIGGLE/TRY",
         "GIGGLE/U",
@@ -987,6 +989,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "POL/USDT",
         "POLYX/TRY",
         "POLYX/USDT",
+        "POPMARTB/USDT",
         "PORTAL/TRY",
         "PORTAL/USDT",
         "PORTO/TRY",
@@ -1472,7 +1475,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1395,
+      "count": 1398,
       "error": null
     },
     "okx": {
@@ -6389,14 +6392,16 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-14.json",
+    "previousSnapshot": "pairs-2026-12-15.json",
     "newPairs": {
-      "binance": [],
+      "binance": [
+        "BYDB/USDT",
+        "GIGADEVB/USDT",
+        "POPMARTB/USDT"
+      ],
       "okx": [],
       "bybit": [],
-      "bitget": [
-        "GEN/USDT"
-      ]
+      "bitget": []
     }
   }
 };
