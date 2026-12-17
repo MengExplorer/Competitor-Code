@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-16.json
+// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-17.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-16T11:58:22.531Z",
+  "collectedAt": "2026-12-17T06:45:10.585Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -975,9 +975,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "PLUME/TRY",
         "PLUME/USDC",
         "PLUME/USDT",
-        "PNUT/TRY",
-        "PNUT/USDC",
-        "PNUT/USDT",
         "POL/BNB",
         "POL/BRL",
         "POL/EUR",
@@ -1475,7 +1472,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1398,
+      "count": 1395,
       "error": null
     },
     "okx": {
@@ -2451,6 +2448,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XBB/USDT",
         "XBE/USDT",
         "XBIDU/USDT",
+        "XBILI/USDT",
         "XBMNR/USDT",
         "XBOT/USDT",
         "XBRKB/USDC",
@@ -2533,6 +2531,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XKO/USDT",
         "XKORU/USDT",
         "XKSTR/USDT",
+        "XKUAISHOU/USDT",
         "XLITE/USDC",
         "XLITE/USDT",
         "XLLY/USDC",
@@ -2730,7 +2729,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1249,
+      "count": 1251,
       "error": null
     },
     "bybit": {
@@ -6392,14 +6391,13 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-15.json",
+    "previousSnapshot": "pairs-2026-12-16.json",
     "newPairs": {
-      "binance": [
-        "BYDB/USDT",
-        "GIGADEVB/USDT",
-        "POPMARTB/USDT"
+      "binance": [],
+      "okx": [
+        "XBILI/USDT",
+        "XKUAISHOU/USDT"
       ],
-      "okx": [],
       "bybit": [],
       "bitget": []
     }
