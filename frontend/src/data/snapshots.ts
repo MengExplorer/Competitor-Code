@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-17.json
+// App 快照: 2026-12-14.json  |  交易对快照: pairs-2026-12-18.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-17T06:45:10.585Z",
+  "collectedAt": "2026-12-18T06:00:06.152Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -366,7 +366,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "CATI/USDC",
         "CATI/USDT",
         "CBRSB/USDT",
-        "CELO/TRY",
         "CELO/USDT",
         "CELR/USDT",
         "CETUS/TRY",
@@ -913,7 +912,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "OP/TRY",
         "OP/USDC",
         "OP/USDT",
-        "OPEN/BNB",
         "OPEN/TRY",
         "OPEN/USDC",
         "OPEN/USDT",
@@ -1472,7 +1470,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1395,
+      "count": 1393,
       "error": null
     },
     "okx": {
@@ -2473,6 +2471,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XCRCL/USDT",
         "XCRDO/USDT",
         "XCRM/USDT",
+        "XCRML/USDT",
         "XCRWD/USDT",
         "XCRWV/USDC",
         "XCRWV/USDT",
@@ -2545,6 +2544,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XLYTE/USDT",
         "XMARA/USDT",
         "XMCD/USDT",
+        "XMEITUAN/USDT",
         "XMETA/USDC",
         "XMETA/USDT",
         "XMINIMAX/USDT",
@@ -2729,7 +2729,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1251,
+      "count": 1253,
       "error": null
     },
     "bybit": {
@@ -3566,6 +3566,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rBTSG/USDT",
         "rBTU/USDT",
         "rBUD/USDT",
+        "rBUG/USDT",
         "rBULL/USDT",
         "rBULZ/USDT",
         "rBURL/USDT",
@@ -4330,6 +4331,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rGXYYY/USDT",
         "rGYRE/USDT",
         "rH/USDT",
+        "rHACK/USDT",
         "rHAL/USDT",
         "rHALO/USDT",
         "rHAPN/USDT",
@@ -4477,6 +4479,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rIGIC/USDT",
         "rIGSB/USDT",
         "rIGV/USDT",
+        "rIHAK/USDT",
         "rIHG/USDT",
         "rIHS/USDT",
         "rIIPR/USDT",
@@ -5354,6 +5357,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rQQQM/USDT",
         "rQS/USDT",
         "rQSR/USDT",
+        "rQTUM/USDT",
         "rQTWO/USDT",
         "rQUAL/USDT",
         "rQUBT/USDT",
@@ -5596,6 +5600,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSMC/USDT",
         "rSMCAY/USDT",
         "rSMCI/USDT",
+        "rSMDS/USDT",
         "rSMG/USDT",
         "rSMH/USDT",
         "rSMMT/USDT",
@@ -6386,20 +6391,26 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3646,
+      "count": 3651,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-16.json",
+    "previousSnapshot": "pairs-2026-12-17.json",
     "newPairs": {
       "binance": [],
       "okx": [
-        "XBILI/USDT",
-        "XKUAISHOU/USDT"
+        "XCRML/USDT",
+        "XMEITUAN/USDT"
       ],
       "bybit": [],
-      "bitget": []
+      "bitget": [
+        "rBUG/USDT",
+        "rHACK/USDT",
+        "rIHAK/USDT",
+        "rQTUM/USDT",
+        "rSMDS/USDT"
+      ]
     }
   }
 };
