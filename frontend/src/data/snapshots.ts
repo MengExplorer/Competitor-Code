@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-21.json
+// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-22.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-21T06:36:53.522Z",
+  "collectedAt": "2026-12-22T07:09:37.329Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -592,7 +592,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "GIGGLE/USDC",
         "GIGGLE/USDT",
         "GLM/USDT",
-        "GLMR/USDT",
         "GLWB/USDT",
         "GMEB/USDT",
         "GMT/TRY",
@@ -600,7 +599,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "GMT/USDT",
         "GMX/USDT",
         "GNO/USDT",
-        "GNS/USDT",
         "GOOGLB/USDT",
         "GPROB/USDT",
         "GPS/TRY",
@@ -629,9 +627,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "HBAR/TRY",
         "HBAR/USDC",
         "HBAR/USDT",
-        "HEI/TRY",
-        "HEI/USDC",
-        "HEI/USDT",
         "HEMI/TRY",
         "HEMI/USDC",
         "HEMI/USDT",
@@ -839,8 +834,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "MORPHO/USDC",
         "MORPHO/USDT",
         "MOVE/USDT",
-        "MOVR/TRY",
-        "MOVR/USDT",
         "MRNAB/USDT",
         "MRVLB/USDT",
         "MSFTB/USDT",
@@ -1470,7 +1463,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "牛来/USDC",
         "牛来/USDT"
       ],
-      "count": 1393,
+      "count": 1386,
       "error": null
     },
     "okx": {
@@ -2370,6 +2363,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "USDT/AED",
         "USDT/AUD",
         "USDT/BRL",
+        "USDT/BRL1",
         "USDT/EUR",
         "USDT/SGD",
         "USDT/TRY",
@@ -2525,6 +2519,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XIREN/USDT",
         "XISRG/USDT",
         "XIWM/USDT",
+        "XJD/USDT",
         "XJNJ/USDC",
         "XJNJ/USDT",
         "XJPM/USDT",
@@ -2548,6 +2543,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XMARA/USDT",
         "XMCD/USDT",
         "XMEITUAN/USDT",
+        "XMELI/USDT",
         "XMETA/USDC",
         "XMETA/USDT",
         "XMINIMAX/USDT",
@@ -2648,6 +2644,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XSTRC/USDT",
         "XTEAM/USDT",
         "XTEM/USDT",
+        "XTENCENT/USDT",
         "XTER/USDT",
         "XTLT/USDT",
         "XTMF/USDT",
@@ -2732,7 +2729,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1256,
+      "count": 1260,
       "error": null
     },
     "bybit": {
@@ -4273,6 +4270,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rGLNG/USDT",
         "rGLOB/USDT",
         "rGLPI/USDT",
+        "rGLTR/USDT",
         "rGLUE/USDT",
         "rGLW/USDT",
         "rGLXY/USDT",
@@ -6390,17 +6388,24 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3647,
+      "count": 3648,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-20.json",
+    "previousSnapshot": "pairs-2026-12-21.json",
     "newPairs": {
       "binance": [],
-      "okx": [],
+      "okx": [
+        "USDT/BRL1",
+        "XJD/USDT",
+        "XMELI/USDT",
+        "XTENCENT/USDT"
+      ],
       "bybit": [],
-      "bitget": []
+      "bitget": [
+        "rGLTR/USDT"
+      ]
     }
   }
 };
