@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-23.json
+// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-24.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-23T06:43:43.340Z",
+  "collectedAt": "2026-12-24T06:53:25.137Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -1646,7 +1646,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "BREV/USDC",
         "BREV/USDT",
         "BRL1/BRL",
-        "BRL1/USDT",
         "BTC/AED",
         "BTC/AUD",
         "BTC/BRL",
@@ -2733,7 +2732,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1261,
+      "count": 1260,
       "error": null
     },
     "bybit": {
@@ -4541,6 +4540,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rIQV/USDT",
         "rIR/USDT",
         "rIRDM/USDT",
+        "rIRE/USDT",
         "rIREN/USDT",
         "rIRM/USDT",
         "rIRMD/USDT",
@@ -6392,24 +6392,18 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3648,
+      "count": 3649,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-22.json",
+    "previousSnapshot": "pairs-2026-12-23.json",
     "newPairs": {
-      "binance": [
-        "KUAISHOUB/USDT",
-        "MEITUANB/USDT",
-        "NVDLB/USDT"
-      ],
-      "okx": [
-        "XOXY/USDT"
-      ],
+      "binance": [],
+      "okx": [],
       "bybit": [],
       "bitget": [
-        "STRATO/USDT"
+        "rIRE/USDT"
       ]
     }
   }
