@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-24.json
+// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-25.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-24T06:53:25.137Z",
+  "collectedAt": "2026-12-25T07:11:45.501Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -3464,7 +3464,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rBELFB/USDT",
         "rBEN/USDT",
         "rBEP/USDT",
-        "rBEPC/USDT",
         "rBFAM/USDT",
         "rBFC/USDT",
         "rBFH/USDT",
@@ -6392,19 +6391,17 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3649,
+      "count": 3648,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-23.json",
+    "previousSnapshot": "pairs-2026-12-24.json",
     "newPairs": {
       "binance": [],
       "okx": [],
       "bybit": [],
-      "bitget": [
-        "rIRE/USDT"
-      ]
+      "bitget": []
     }
   }
 };
