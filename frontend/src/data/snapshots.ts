@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-25.json
+// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-26.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-25T07:11:45.501Z",
+  "collectedAt": "2026-12-26T06:52:01.730Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -3067,7 +3067,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "NOM/USDT",
         "NOT/USDT",
         "NPC/USDT",
-        "NS/USDT",
         "NXPC/USDT",
         "NYM/USDT",
         "O/USDT",
@@ -3094,9 +3093,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "PHA/USDT",
         "PI/USDT",
         "PIXEL/USDT",
-        "PLAI/USDT",
         "PLUME/USDT",
-        "PNUT/USDT",
         "POL/USDT",
         "POLYX/USDT",
         "PONS/USDT",
@@ -6316,7 +6313,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "U/USDC",
         "U/USDT",
         "UAI/USDT",
-        "UMXM/USDT",
         "UNI/USDC",
         "UNI/USDT",
         "UNITAS/USDT",
@@ -6391,12 +6387,12 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3648,
+      "count": 3644,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-24.json",
+    "previousSnapshot": "pairs-2026-12-25.json",
     "newPairs": {
       "binance": [],
       "okx": [],
