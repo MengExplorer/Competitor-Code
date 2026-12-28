@@ -167,6 +167,14 @@
     {
       "key": "bybit",
       "name": "Bybit",
+      "version": "5.32.0",
+      "releaseDate": "2026-12-25T06:17:02Z",
+      "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
+      "recordedAt": "2026-12-28T07:34:18.854Z"
+    },
+    {
+      "key": "bybit",
+      "name": "Bybit",
       "version": "5.31.5",
       "releaseDate": "2026-12-15T14:11:43Z",
       "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
@@ -235,14 +243,6 @@
       "releaseDate": "2026-10-16T06:59:28Z",
       "releaseNotes": "1. 全新理財平台：全新 App 首頁。一個平台，盡享無限機遇。\n\n2. Bybit 股票：股票交易正式上線！打破加密貨幣局限，多元投資盡在掌握。",
       "recordedAt": "2026-10-19T05:27:00.482Z"
-    },
-    {
-      "key": "bybit",
-      "name": "Bybit",
-      "version": "5.26.5",
-      "releaseDate": "2026-10-09T03:09:58Z",
-      "releaseNotes": "此版本更新包括：\n\n1. 用戶界面煥新升級，整體操作體驗更加絲滑流暢。\n2. 修復功能問題，提升應用穩定性，進一步優化使用體驗。",
-      "recordedAt": "2026-10-12T06:43:20.707Z"
     }
   ],
   "bitget": [

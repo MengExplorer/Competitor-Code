@@ -1,10 +1,10 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-21.json  |  交易对快照: pairs-2026-12-27.json
+// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-28.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
-  "collectedAt": "2026-12-21T06:36:53.772Z",
+  "collectedAt": "2026-12-28T07:34:18.854Z",
   "storeCountry": "hk",
   "apps": [
     {
@@ -44,12 +44,12 @@ export const appSnapshot: AppSnapshot | null = {
       "bundleId": "com.bybit.app",
       "trackName": "Bybit - 虛擬貨幣交易所｜比特幣、美股與 crypto",
       "sellerName": "Bybit Fintech Limited",
-      "version": "5.31.5",
-      "releaseDate": "2026-12-15T14:11:43Z",
+      "version": "5.32.0",
+      "releaseDate": "2026-12-25T06:17:02Z",
       "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
       "trackViewUrl": "https://apps.apple.com/hk/app/bybit-%E8%99%9B%E6%93%AC%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80-%E6%AF%94%E7%89%B9%E5%B9%A3-%E7%BE%8E%E8%82%A1%E8%88%87-crypto/id1488296980?uo=4",
       "versionChanged": true,
-      "previousVersion": "5.31.0",
+      "previousVersion": "5.31.5",
       "error": null
     },
     {
@@ -63,15 +63,15 @@ export const appSnapshot: AppSnapshot | null = {
       "releaseDate": "2026-12-17T03:21:23Z",
       "releaseNotes": "Bitget 全新版本來了，為您帶來更多實用功能：\n- 交易頁與 K 線頁全新融合，看行情、下單一步到位\n- UTA 帳戶新增盈虧分析，持倉收益一目了然\n- UTA 帳戶支援 Cash+ 一鍵還債，還款更省心\n- 錯誤修復及其他改進，使用更穩定更可靠\n我們不斷優化體驗，立即升級 Bitget，開啟您的全新交易旅程",
       "trackViewUrl": "https://apps.apple.com/hk/app/bitget-%E6%AF%94%E7%89%B9%E5%B9%A3-%E4%BB%A5%E5%A4%AA%E5%B9%A3%E5%8A%A0%E5%AF%86%E8%B2%A8%E5%B9%A3%E4%BA%A4%E6%98%93%E6%89%80/id1442778704?uo=4",
-      "versionChanged": true,
-      "previousVersion": "3.4.0",
+      "versionChanged": false,
+      "previousVersion": "3.5.0",
       "error": null
     }
   ]
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-27T06:43:10.146Z",
+  "collectedAt": "2026-12-28T07:34:18.213Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -6392,7 +6392,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-26.json",
+    "previousSnapshot": "pairs-2026-12-27.json",
     "newPairs": {
       "binance": [],
       "okx": [],
@@ -6571,6 +6571,14 @@ export const appHistory: AppHistory = {
     {
       "key": "bybit",
       "name": "Bybit",
+      "version": "5.32.0",
+      "releaseDate": "2026-12-25T06:17:02Z",
+      "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
+      "recordedAt": "2026-12-28T07:34:18.854Z"
+    },
+    {
+      "key": "bybit",
+      "name": "Bybit",
       "version": "5.31.5",
       "releaseDate": "2026-12-15T14:11:43Z",
       "releaseNotes": "Bybit ：集加密貨幣、股票、合約及多資產交易於一身的全新金融平台。\n\n我們優化了 Bybit 現貨、Bybit 理財、Bybit P2P 等功能的使用體驗，加載速度更快，切換更流暢。",
@@ -6639,14 +6647,6 @@ export const appHistory: AppHistory = {
       "releaseDate": "2026-10-16T06:59:28Z",
       "releaseNotes": "1. 全新理財平台：全新 App 首頁。一個平台，盡享無限機遇。\n\n2. Bybit 股票：股票交易正式上線！打破加密貨幣局限，多元投資盡在掌握。",
       "recordedAt": "2026-10-19T05:27:00.482Z"
-    },
-    {
-      "key": "bybit",
-      "name": "Bybit",
-      "version": "5.26.5",
-      "releaseDate": "2026-10-09T03:09:58Z",
-      "releaseNotes": "此版本更新包括：\n\n1. 用戶界面煥新升級，整體操作體驗更加絲滑流暢。\n2. 修復功能問題，提升應用穩定性，進一步優化使用體驗。",
-      "recordedAt": "2026-10-12T06:43:20.707Z"
     }
   ],
   "bitget": [
