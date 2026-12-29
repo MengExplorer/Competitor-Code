@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-28.json
+// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-29.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-28T07:34:18.213Z",
+  "collectedAt": "2026-12-29T07:48:11.653Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -3758,7 +3758,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rCOTY/USDT",
         "rCOUR/USDT",
         "rCPA/USDT",
-        "rCPAC/USDT",
+        "rCPACY/USDT",
         "rCPAY/USDT",
         "rCPB/USDT",
         "rCPK/USDT",
@@ -6047,7 +6047,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rVPG/USDT",
         "rVRDN/USDT",
         "rVREX/USDT",
-        "rVRNS/USDT",
         "rVRSK/USDT",
         "rVRSN/USDT",
         "rVRT/USDT",
@@ -6387,17 +6386,19 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3644,
+      "count": 3643,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-27.json",
+    "previousSnapshot": "pairs-2026-12-28.json",
     "newPairs": {
       "binance": [],
       "okx": [],
       "bybit": [],
-      "bitget": []
+      "bitget": [
+        "rCPACY/USDT"
+      ]
     }
   }
 };
