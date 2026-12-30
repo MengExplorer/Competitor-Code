@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-29.json
+// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-30.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-29T07:48:11.653Z",
+  "collectedAt": "2026-12-30T07:28:40.130Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -2490,7 +2490,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "XEWY/USDC",
         "XEWY/USDT",
         "XEWZ/USDT",
-        "XFLEX/USDT",
         "XFLNC/USDT",
         "XFLY/USDT",
         "XFWDI/USDT",
@@ -2732,7 +2731,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDC",
         "ZRX/USDT"
       ],
-      "count": 1260,
+      "count": 1259,
       "error": null
     },
     "bybit": {
@@ -4720,7 +4719,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rLEVI/USDT",
         "rLFTO/USDT",
         "rLFUS/USDT",
-        "rLGHL/USDT",
         "rLGIH/USDT",
         "rLGN/USDT",
         "rLGND/USDT",
@@ -5580,7 +5578,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSKYW/USDT",
         "rSLAB/USDT",
         "rSLB/USDT",
-        "rSLBT/USDT",
         "rSLDB/USDT",
         "rSLDE/USDT",
         "rSLF/USDT",
@@ -6386,19 +6383,17 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3643,
+      "count": 3641,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-28.json",
+    "previousSnapshot": "pairs-2026-12-29.json",
     "newPairs": {
       "binance": [],
       "okx": [],
       "bybit": [],
-      "bitget": [
-        "rCPACY/USDT"
-      ]
+      "bitget": []
     }
   }
 };
