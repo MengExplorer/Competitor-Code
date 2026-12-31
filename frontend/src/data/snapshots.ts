@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-30.json
+// App 快照: 2026-12-28.json  |  交易对快照: pairs-2026-12-31.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2026-12-30T07:28:40.130Z",
+  "collectedAt": "2026-12-31T07:32:24.272Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -3196,7 +3196,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rAGM/USDT",
         "rAGNC/USDT",
         "rAGO/USDT",
-        "rAGPU/USDT",
         "rAGRO/USDT",
         "rAGX/USDT",
         "rAGYS/USDT",
@@ -3261,7 +3260,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rAMLX/USDT",
         "rAMN/USDT",
         "rAMP/USDT",
-        "rAMPG/USDT",
         "rAMPH/USDT",
         "rAMPL/USDT",
         "rAMPX/USDT",
@@ -3543,7 +3541,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rBRO/USDT",
         "rBROS/USDT",
         "rBRSL/USDT",
-        "rBRUN/USDT",
         "rBRVE/USDT",
         "rBRX/USDT",
         "rBRZE/USDT",
@@ -3635,7 +3632,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rCDE/USDT",
         "rCDLR/USDT",
         "rCDNA/USDT",
-        "rCDNL/USDT",
         "rCDNS/USDT",
         "rCDP/USDT",
         "rCDRE/USDT",
@@ -3702,7 +3698,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rCLS/USDT",
         "rCLSK/USDT",
         "rCLVT/USDT",
-        "rCLW/USDT",
         "rCLX/USDT",
         "rCMBT/USDT",
         "rCMC/USDT",
@@ -4032,7 +4027,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rERIC/USDT",
         "rERIE/USDT",
         "rERO/USDT",
-        "rEROC/USDT",
         "rEROK/USDT",
         "rES/USDT",
         "rESAB/USDT",
@@ -4051,7 +4045,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rETOR/USDT",
         "rETR/USDT",
         "rETSY/USDT",
-        "rEU/USDT",
         "rEUV/USDT",
         "rEVCM/USDT",
         "rEVEX/USDT",
@@ -4072,7 +4065,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rEXEL/USDT",
         "rEXK/USDT",
         "rEXLS/USDT",
-        "rEXOD/USDT",
         "rEXP/USDT",
         "rEXPD/USDT",
         "rEXPE/USDT",
@@ -4195,13 +4187,11 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rFTAI/USDT",
         "rFTDR/USDT",
         "rFTGC/USDT",
-        "rFTH/USDT",
         "rFTI/USDT",
         "rFTNT/USDT",
         "rFTRE/USDT",
         "rFTS/USDT",
         "rFTV/USDT",
-        "rFUBO/USDT",
         "rFUJHY/USDT",
         "rFUJIY/USDT",
         "rFUL/USDT",
@@ -4491,7 +4481,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rIMNM/USDT",
         "rIMO/USDT",
         "rIMOS/USDT",
-        "rIMSR/USDT",
         "rIMTX/USDT",
         "rIMVT/USDT",
         "rINBX/USDT",
@@ -4774,7 +4763,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rLSPD/USDT",
         "rLSRCY/USDT",
         "rLSTR/USDT",
-        "rLTBR/USDT",
         "rLTC/USDT",
         "rLTGO/USDT",
         "rLTH/USDT",
@@ -5153,7 +5141,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rOSIS/USDT",
         "rOSK/USDT",
         "rOSPN/USDT",
-        "rOSS/USDT",
         "rOSW/USDT",
         "rOTEX/USDT",
         "rOTF/USDT",
@@ -5180,7 +5167,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rPAM/USDT",
         "rPANW/USDT",
         "rPAR/USDT",
-        "rPARA/USDT",
         "rPARR/USDT",
         "rPATH/USDT",
         "rPATK/USDT",
@@ -5371,7 +5357,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rRBCAA/USDT",
         "rRBLX/USDT",
         "rRBRK/USDT",
-        "rRCAT/USDT",
         "rRCI/USDT",
         "rRCL/USDT",
         "rRCRUY/USDT",
@@ -5578,6 +5563,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSKYW/USDT",
         "rSLAB/USDT",
         "rSLB/USDT",
+        "rSLBT/USDT",
         "rSLDB/USDT",
         "rSLDE/USDT",
         "rSLF/USDT",
@@ -5649,7 +5635,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rSPHR/USDT",
         "rSPHY/USDT",
         "rSPIB/USDT",
-        "rSPIR/USDT",
         "rSPLV/USDT",
         "rSPMD/USDT",
         "rSPMO/USDT",
@@ -5949,7 +5934,6 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "rUPWK/USDT",
         "rURA/USDT",
         "rURBN/USDT",
-        "rURG/USDT",
         "rURGN/USDT",
         "rURI/USDT",
         "rURNM/USDT",
@@ -6383,17 +6367,19 @@ export const pairsSnapshot: PairsSnapshot | null = {
         "ZRX/USDT",
         "ZTC/USDT"
       ],
-      "count": 3641,
+      "count": 3625,
       "error": null
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-29.json",
+    "previousSnapshot": "pairs-2026-12-30.json",
     "newPairs": {
       "binance": [],
       "okx": [],
       "bybit": [],
-      "bitget": []
+      "bitget": [
+        "rSLBT/USDT"
+      ]
     }
   }
 };
