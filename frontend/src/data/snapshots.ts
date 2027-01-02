@@ -1,6 +1,6 @@
 // 该文件由 scripts/embed-data.mjs 自动生成，请勿手动编辑。
 // 快照来源目录: /home/runner/work/Competitor-Code/Competitor-Code/data/snapshots
-// App 快照: 2026-12-28.json  |  交易对快照: pairs-2027-01-01.json
+// App 快照: 2026-12-28.json  |  交易对快照: pairs-2027-01-02.json
 import type { AppSnapshot, PairsSnapshot, AppHistory } from '@/types';
 
 export const appSnapshot: AppSnapshot | null = {
@@ -71,7 +71,7 @@ export const appSnapshot: AppSnapshot | null = {
 };
 
 export const pairsSnapshot: PairsSnapshot | null = {
-  "collectedAt": "2027-01-01T07:45:21.623Z",
+  "collectedAt": "2027-01-02T07:20:30.289Z",
   "pairFormat": "BASE/QUOTE",
   "exchanges": {
     "binance": {
@@ -6369,7 +6369,7 @@ export const pairsSnapshot: PairsSnapshot | null = {
     }
   },
   "comparison": {
-    "previousSnapshot": "pairs-2026-12-31.json",
+    "previousSnapshot": "pairs-2027-01-01.json",
     "newPairs": {
       "binance": [],
       "okx": [],
